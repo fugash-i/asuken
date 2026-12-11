@@ -1,0 +1,6 @@
+.env
+.asken_cookies.json
+*_bak.py
+__pycache__/
+*.pyc
+.DS_Store
